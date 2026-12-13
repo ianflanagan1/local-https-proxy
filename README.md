@@ -65,6 +65,17 @@ The proxy passes `X-Forwarded-For`, `X-Forwarded-Proto` and `X-Forwarded-Host` u
 | `devbox run -- task logs` | Follow Caddy's log: routes as they change, certificates as they're issued |
 | `devbox run -- task config` | Show the config Caddy is running, built from every running container's labels |
 
+## Development
+
+```sh
+devbox run -- task setup   # once after cloning: turn on the git pre-commit hook
+devbox run -- task check   # every check; there are none yet
+```
+
+Before each commit the hook runs `task pre-commit`. Stage everything first (`git add -A`): the hook refuses a commit that leaves changes unstaged or files untracked.
+
+To run parallel Claude Code sessions, each in its own worktree, start each with `task agent:start` from the repository root. That needs the agent-worktrees repository checked out at `~/projects/agent-worktrees`; the other tasks work without it.
+
 ## Notes
 
 - **Certificate Transparency.** Every certificate Let's Encrypt issues is published in public logs, so hostnames you use are visible there.
