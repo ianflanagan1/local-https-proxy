@@ -54,7 +54,7 @@ The labels are a [Caddyfile written as labels](https://github.com/lucaslorentz/c
 
 The proxy passes `X-Forwarded-For`, `X-Forwarded-Proto` and `X-Forwarded-Host` upstream, and redirects HTTP to HTTPS.
 
-[stack-worktrees](https://github.com/ianflanagan1/stack-worktrees) sets these names up for a project's git worktrees: `main.<project>.dev.example.com` for the main worktree and `wt1` to `wt9` for the others.
+[stack-worktrees](https://github.com/ianflanagan1/stack-worktrees) sets these names up for a project's git worktrees: `main.<project>.dev.example.com` for the main worktree and `stack-worktree-1` to `stack-worktree-9` for the others.
 
 ## Commands
 
