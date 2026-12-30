@@ -18,6 +18,6 @@ Run each as `devbox run -- task <name>`:
 | `check` | `fix:check`, `lint`, `analyze`, `test:all`; for CI |
 | `up`, `down`, `logs`, `config` | The proxy's own commands, in the README; no check runs them |
 
-Parallel agent sessions each work in a slot of the worktree pool (`task pool:start`; see `~/projects/go/pool-worktrees/README.md`), configured by `.config/pool-worktrees.toml`. A slot is at `~/pool-worktrees/local-https-proxy/slot-NN`, so a path to anything outside the repository must not be relative. A slot has no `.env`, so run `up` only from the main checkout.
+Parallel agent sessions each work in a pool worktree (see `~/projects/go/pool-worktrees/README.md`), so a path to anything outside the repository must not be relative. A pool worktree has no `.env`, so run `up` only from the main checkout.
 
 @~/projects/go/pool-worktrees/AGENT.md
